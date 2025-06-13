@@ -21,16 +21,7 @@ Ce diagramme a pour but de montrer les différents projets présents dans notre 
 * `QuartoApp` : Ce projet est est donc la partie graphique qui met en liaison Model, Persistance et Manager. Il permet à tout utilisateur d'exploiter l'application de l'ouverture à sa fermeture. 
 * `Persistance` : Ce projet permet de sauvegarder et de charger les données de jeu <span style="color: #a93226">(à implémenter)</span>.
 
-```plantuml
-hide circle
-allowmixing
-skinparam classAttributeIconSize 0
-skinparam classBackgroundColor #B4D8EE
-skinparam classBorderColor #3B4D94
-skinparam classArrowColor #3B4D94
-skinparam classFontColor #black
-
-@startuml
+```mermaid
 package Model {
 }
 package Manager {
@@ -49,7 +40,6 @@ Manager ..> Model : <<use>>
 QuartoApp ..> Manager : <<use>>
 
 ConsoleApp ..> Manager : <<use>>
-@enduml
 ```
 # Description des classes de l'application
 ## Projet Model
